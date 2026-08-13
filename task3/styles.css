@@ -1,0 +1,376 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0a2540;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+header nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    width: 100%;
+    min-height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0.75rem 5%;
+
+    background-color: #635bff;
+    color: white;
+
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.12);
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+
+    list-style: none;
+}
+
+header nav ul li {
+    width: auto;
+    padding: 0.5rem;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+header nav ul .title {
+    margin-right: 0.25rem;
+
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+
+header nav .sign-in-options {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+header nav .sign-in-options a {
+    padding: 0.5rem 0.8rem;
+
+    color: #635bff;
+    background-color: white;
+
+    text-decoration: none;
+
+    font-size: 0.75rem;
+    font-weight: 600;
+
+    border-radius: 25px;
+}
+.hero-section {
+    min-height: 100vh;
+
+    padding: 100px 6% 60px;
+
+    background-image: url("https://images.stripeassets.com/fzn2n1nzq965/115d4Vd5LVAsqFGDR1ClAv/0ceb2c44a7a7182cd624262420af7544/wave-fallback-desktop.png");
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section .overview {
+    color: gray;
+
+    display: inline-block;
+
+    margin-top: 2rem;
+
+    font-size: 0.9rem;
+}
+
+.hero-section .main-text {
+    display: block;
+
+    width: 100%;
+
+    margin-top: 0.75rem;
+
+    font-size: clamp(1.8rem, 7vw, 3rem);
+
+    line-height: 1.2;
+}
+
+.hero-section .main-text em {
+    color: rgb(0, 75, 115);
+}
+
+.hero-section a {
+    background-color: rgb(0, 69, 189);
+    color: white;
+
+    display: inline-block;
+
+    padding: 0.7rem 1.2rem;
+    margin: 1.25rem 0;
+
+    border-radius: 20px;
+
+    text-decoration: none;
+    font-weight: bolder;
+
+    font-size: 0.9rem;
+}
+
+.our-info {
+    padding: 4rem 6%;
+
+    background-color: #f6f9fc;
+
+    text-align: center;
+}
+
+.our-info h2 {
+    margin-bottom: 1rem;
+
+    font-size: clamp(1.8rem, 6vw, 2.5rem);
+}
+
+.our-info span {
+    color: gray;
+
+    display: inline-block;
+
+    margin-bottom: 3rem;
+
+    font-size: 0.95rem;
+}
+
+.our-info span em {
+    color: black;
+    display: block;
+}
+.billing-details {
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 1.5rem;
+
+    width: 100%;
+    max-width: 1100px;
+
+    margin: auto;
+}
+
+.card {
+    width: 100%;
+
+    padding: 1.5rem;
+
+    background-color: white;
+
+    border: 1px solid #e6ebf1;
+    border-radius: 16px;
+
+    box-shadow: 0 10px 30px rgba(50, 50, 93, 0.08);
+}
+
+.billing-details img {
+    display: block;
+
+    width: 100%;
+    max-height: 500px;
+
+    object-fit: contain;
+}
+
+footer {
+    padding: 2rem 5%;
+
+    color: #8898aa;
+
+    background-color: rgb(0, 69, 189);
+
+    text-align: center;
+
+    font-size: 0.85rem;
+}
+
+@media (min-width: 768px) {
+
+    header nav {
+        min-height: 70px;
+
+        padding: 0.9rem 6%;
+    }
+
+    header nav ul {
+        gap: 0.5rem;
+    }
+
+    header nav ul li {
+        padding: 0.6rem 0.75rem;
+
+        font-size: 0.9rem;
+    }
+
+    header nav ul .title {
+        margin-right: 0.75rem;
+
+        font-size: 1.6rem;
+    }
+
+    header nav .sign-in-options {
+        gap: 0.6rem;
+    }
+
+    header nav .sign-in-options a {
+        padding: 0.6rem 1rem;
+
+        font-size: 0.85rem;
+    }
+    .hero-section {
+        padding: 130px 8% 80px;
+
+        background-position: right center;
+    }
+
+    .hero-section .main-text {
+        width: 70%;
+
+        font-size: clamp(2.2rem, 5vw, 3.2rem);
+    }
+
+    .hero-section .overview {
+        margin-top: 3rem;
+    }
+
+    .our-info {
+        padding: 5rem 8%;
+    }
+
+    .our-info span {
+        margin-bottom: 3.5rem;
+    }
+
+    .billing-details {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 2rem;
+    }
+
+    .card {
+        padding: 2rem;
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    header nav {
+        min-height: 75px;
+
+        padding: 1rem 7%;
+    }
+
+    header nav ul {
+        gap: 0.3rem;
+    }
+
+    header nav ul li {
+        padding: 0.625rem 0.9375rem;
+
+        font-size: 0.9375rem;
+    }
+
+    header nav ul .title {
+        margin-right: 0.9375rem;
+
+        font-size: 1.625rem;
+    }
+
+    header nav .sign-in-options {
+        gap: 0.625rem;
+    }
+
+    header nav .sign-in-options a {
+        padding: 0.625rem 1.125rem;
+
+        font-size: 0.875rem;
+    }
+
+
+    .hero-section {
+        min-height: 700px;
+
+        padding: 180px 10% 100px;
+
+        background-position: right center;
+    }
+
+    .hero-section .overview {
+        margin-top: 6rem;
+    }
+
+    .hero-section .main-text {
+        width: 50%;
+
+        font-size: 30px;
+    }
+
+
+    .our-info {
+        padding: 100px 10%;
+    }
+
+    .our-info h2 {
+        font-size: 35px;
+    }
+
+    .our-info span {
+        margin-bottom: 70px;
+    }
+
+    .billing-details {
+        max-width: 1100px;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 30px;
+    }
+
+    .card {
+        padding: 30px;
+    }
+
+}
+
+@media (min-width: 1200px) {
+
+    .hero-section .main-text {
+        font-size: 3rem;
+    }
+
+    .billing-details {
+        gap: 2rem;
+    }
+
+}

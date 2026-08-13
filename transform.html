@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        .card {
+            border: 1px solid black;
+            padding: 100px;
+            width: 200px;
+            /* perspective: 500px; */
+        }
+
+        .text {
+            border: 1px solid red;
+            padding: 40px;
+            /* transform: rotate(270deg); */
+            /* transform: rotateX(90deg); */
+            /* transform: rotateX(180deg); */
+            /* transform: rotate3d(70,80,87,70deg); */
+
+            /* transform: translate(100px,50px); */
+            /* transform: translateX(10px); */
+            /* transform: translateY(20px); */
+            /* transform: translateZ(-30rem); */
+
+
+            /* transform: scale(1.5); */
+            /* transform: scaleX(1.5); */
+            /* transform: scaleY(1.5); */
+
+            /* transform: skew(10deg,60deg); */
+        
+            transform: matrix(1,0,0,1,10,50);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas, maiores?</div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tansitions</title>
+    <style>
+        .btn {
+            background-color: blue;
+            transition-property: background-color;
+            transition-delay: 1s;
+        }
+
+        .btn:hover {
+            background-color: green;
+        }
+
+        h1 {
+            transition-property: color;
+            transition-delay: 1s;
+        }
+
+        h1:hover {
+            color: red;
+        }
+
+        .square {
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+            transition-delay: 1s;
+        }
+
+        .square:hover {
+            border-radius: 50%;
+        }
+
+        .grow-radius {
+            transition: all 0.5s;
+        }
+
+        .grow-radius:hover {
+            padding: 10px;
+            border-radius: 10px;
+            background-color: red;
+        }
+        .card {
+            width: 150px;
+            border: 1px solid gray;
+            padding: 10px;
+            text-align: center;
+            transition: all 1s ease-in-out 1s;
+        }
+        .card img {
+            width: 150px;
+        }
+        .card:hover {
+            border-radius: 50px;
+            overflow: hidden;
+            background:url('https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cHJvZHVjdHxlbnwwfHwwfHx8MA%3D%3D');
+            box-shadow: 1px 1px 10px 8px rgba(0, 0, 0, 0.361);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Task 1: Button Color
+        Create a button.
+        Normal: background-color: blue
+        Hover: background-color: green
+        Add a 1-second transition.
+        Observe the difference with and without transition. -->
+    <button class="btn">Click Me</button>
+
+    <!-- Task 2: Text Color
+
+    Create a heading.
+    Normal color: black.
+    On hover: change it to red.
+    Apply a transition to the color. -->
+
+    <h1>I will change color on hover</h1>
+    <!-- 
+
+    Create a square box.
+    On hover, change it into a circle.
+    Use border-radius.
+    Add a 1s transition. -->
+
+    <div class="square"></div>
+
+    <!-- 
+    Task 4: Growing Button
+    Create a button that on hover:
+
+    Changes background color
+    Becomes slightly wider
+    Gets rounded corners -->
+
+    <button class="grow-radius">Button 1</button>
+
+<!-- 
+    Create a card containing:
+
+    Image
+    Title
+    Description
+    Button
+
+    On hover:
+
+    Card background changes
+    Shadow becomes stronger
+    Border radius increases
+
+    Make all changes smooth. -->
+
+    <div class="card">
+        <img src="https://plus.unsplash.com/premium_photo-1664392147011-2a720f214e01?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cHJvZHVjdHxlbnwwfHwwfHx8MA%3D%3D" alt="">
+        <h2>Product</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <button>Add to Cart</button>
+    </div>
+</body>
+
+</html>

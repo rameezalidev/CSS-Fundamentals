@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations in CSS</title>
+
+    <style>
+        body {
+            width: 98vw;
+            height: 97vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .outer-box {
+            background-color: rgba(128, 128, 128, 0.443);
+            height: 50px;
+            width: 50%;
+        }
+
+        .inner-box {
+            width: 3px;
+            height: 100%;
+            background-color: black;
+            animation-name: startload;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in-out;
+        }
+
+
+        .outer-box-1 {
+            background-color: rgba(101, 110, 230, 0.443);
+            height: 300px;
+            width: 300px;
+            margin: 50px;
+        }
+
+        .inner-box-1 {
+            height: 150px;
+            width: 150px;
+            background-color: blue;
+            animation-name: movesquare;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in-out;
+            position: absolute;
+        }
+
+        @keyframes startload {
+            from {
+                width: 3px;
+            }
+
+            to {
+                width: 100%;
+            }
+        }
+
+        @keyframes movesquare {
+            0% {
+
+                transform: translate(0, 0);
+            }
+
+            25% {
+                transform: translate(100%, 0);
+            }
+            50% {
+                transform: translate(100%,100%);
+            }
+            75% {
+                transform: translate(0%, 100%);
+            }
+
+            100% {
+                transform: translate(0%, 0%);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Loading Bar....</h1>
+    <div class="outer-box">
+        <div class="inner-box">
+
+        </div>
+    </div>
+
+    <h1>Loading Square....</h1>
+    <div class="outer-box-1">
+        <div class="inner-box-1">
+
+        </div>
+    </div>
+</body>
+
+</html>
